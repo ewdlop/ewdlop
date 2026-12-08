@@ -1,6 +1,6 @@
 12/09/2026
 
-People who think GitHub users are bad simply because they use GitHub, then p are mistaken.
+People p, who think GitHub users are bad simply because they use GitHub, then p are mistaken.
  
 Are you also one of those people who thought quantum entanglement was something bad simply because of how the term sounded? If so, do you also dislike manure just because of what it's called? Don't you use a knife to cut things? Does that make knives inherently bad?
  
