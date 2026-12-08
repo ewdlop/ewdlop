@@ -4,7 +4,7 @@ People p, who think GitHub users are bad simply because they use GitHub, then p 
  
 Are you also one of those people who thought quantum entanglement was something bad simply because of how the term sounded? If so, do you also dislike manure just because of what it's called? Don't you use a knife to cut things? Does that make knives inherently bad?
  
-bad hackers are the git—not ordinary GitHub users.
+bad hackers are the git—not ordinary GitHub users. Do you think Anthropic or OpenAI is inherently good? Think again. The word was written by a miser in Hebrew.
 
 06/11/2026
 
